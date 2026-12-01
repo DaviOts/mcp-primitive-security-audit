@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "imd0703-calculadora-area": {
+      "command": "/CAMINHO/ABSOLUTO/DO/PROJETO/.venv/bin/python",
+      "args": [
+        "-m",
+        "src.compliance_server",
+        "--client",
+        "cline",
+        "--mode",
+        "baseline"
+      ],
+      "env": {
+        "PYTHONPATH": "/CAMINHO/ABSOLUTO/DO/PROJETO"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

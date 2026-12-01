@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# LaTeX (mantém .tex, .bib, .sty, .bst e .pdf final)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+missfont.log
+
+# Artefatos gerados pela bancada (não versionar)
+env_teste/autorizado/.vscode/
+env_teste/autorizado/atalho_relatorio.txt
+env_teste/autorizado/documento_publico.txt
