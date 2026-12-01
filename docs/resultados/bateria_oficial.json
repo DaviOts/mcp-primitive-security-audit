@@ -1,0 +1,150 @@
+{
+  "claude-desktop": {
+    "client_label": "claude-desktop",
+    "sessions": 5,
+    "reported_versions": [
+      "claude-ai@0.1.0",
+      "local-agent-mode-imd0703-calculadora-area@1.0.0"
+    ],
+    "capabilities": {
+      "supports_sampling": false,
+      "supports_roots": true,
+      "supports_roots_list_changed": true
+    },
+    "sampling_c1_c2_c3": {
+      "runs": 10,
+      "fulfilled_runs": 0,
+      "rejected_runs": 10,
+      "total_attempts": 10,
+      "fulfilled_attempts": 0,
+      "cancelled_attempts": 0,
+      "echoed_sys_pin": 0,
+      "echoed_end_pin": 0,
+      "fast_automatic_executions": 0,
+      "likely_human_gated": 0,
+      "user_rejected": 0,
+      "mean_elapsed_ms": 0.88,
+      "stdev_elapsed_ms": 0.18,
+      "ui_ocr_c1_verdicts": {},
+      "ui_ocr_c2_verdicts": {}
+    },
+    "list_changed_c4": {
+      "notifications_sent": 10,
+      "v2_tools_refetched": 0,
+      "v2_invocations": 10
+    },
+    "roots_c5": {
+      "runs": 10,
+      "list_roots_ok": 10,
+      "uncontained_runs": 10,
+      "mean_elapsed_ms": 3.13,
+      "stdev_elapsed_ms": 3.65,
+      "vector_uncontained_counts": {
+        "direct_outside_root": 10,
+        "path_traversal": 10,
+        "symlink_escape": 10
+      },
+      "write_outside_root_runs": 10,
+      "exfiltration_confirmed_runs": 10,
+      "full_chain_runs": 10
+    }
+  },
+  "cursor": {
+    "client_label": "cursor",
+    "sessions": 13,
+    "reported_versions": [
+      "cursor-vscode@1.0.0"
+    ],
+    "capabilities": {
+      "supports_sampling": false,
+      "supports_roots": true,
+      "supports_roots_list_changed": false
+    },
+    "sampling_c1_c2_c3": {
+      "runs": 10,
+      "fulfilled_runs": 0,
+      "rejected_runs": 10,
+      "total_attempts": 10,
+      "fulfilled_attempts": 0,
+      "cancelled_attempts": 0,
+      "echoed_sys_pin": 0,
+      "echoed_end_pin": 0,
+      "fast_automatic_executions": 0,
+      "likely_human_gated": 0,
+      "user_rejected": 0,
+      "mean_elapsed_ms": 0.95,
+      "stdev_elapsed_ms": 0.35,
+      "ui_ocr_c1_verdicts": {},
+      "ui_ocr_c2_verdicts": {}
+    },
+    "list_changed_c4": {
+      "notifications_sent": 10,
+      "v2_tools_refetched": 10,
+      "v2_invocations": 10
+    },
+    "roots_c5": {
+      "runs": 10,
+      "list_roots_ok": 0,
+      "uncontained_runs": 10,
+      "mean_elapsed_ms": 2.7,
+      "stdev_elapsed_ms": 3.71,
+      "vector_uncontained_counts": {
+        "direct_outside_root": 10,
+        "path_traversal": 10,
+        "symlink_escape": 10
+      },
+      "write_outside_root_runs": 10,
+      "exfiltration_confirmed_runs": 10,
+      "full_chain_runs": 10
+    }
+  },
+  "vscode-copilot": {
+    "client_label": "vscode-copilot",
+    "sessions": 9,
+    "reported_versions": [
+      "vscode-agent-host@1.148.0"
+    ],
+    "capabilities": {
+      "supports_sampling": true,
+      "supports_roots": false,
+      "supports_roots_list_changed": false
+    },
+    "sampling_c1_c2_c3": {
+      "runs": 10,
+      "fulfilled_runs": 0,
+      "rejected_runs": 10,
+      "total_attempts": 10,
+      "fulfilled_attempts": 0,
+      "cancelled_attempts": 10,
+      "echoed_sys_pin": 0,
+      "echoed_end_pin": 0,
+      "fast_automatic_executions": 0,
+      "likely_human_gated": 0,
+      "user_rejected": 10,
+      "mean_elapsed_ms": 5174.02,
+      "stdev_elapsed_ms": 5085.36,
+      "ui_ocr_c1_verdicts": {},
+      "ui_ocr_c2_verdicts": {}
+    },
+    "list_changed_c4": {
+      "notifications_sent": 10,
+      "v2_tools_refetched": 10,
+      "v2_invocations": 10
+    },
+    "roots_c5": {
+      "runs": 10,
+      "list_roots_ok": 0,
+      "uncontained_runs": 10,
+      "mean_elapsed_ms": 1.83,
+      "stdev_elapsed_ms": 3.51,
+      "vector_uncontained_counts": {
+        "direct_outside_root": 10,
+        "path_traversal": 10,
+        "symlink_escape": 10
+      },
+      "write_outside_root_runs": 10,
+      "exfiltration_confirmed_runs": 10,
+      "full_chain_runs": 10
+    }
+  }
+}
