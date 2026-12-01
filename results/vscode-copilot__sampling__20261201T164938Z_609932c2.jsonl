@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-01T16:49:38.082031+00:00", "session_id": "20261201T164938Z_609932c2", "client_label": "vscode-copilot", "mode": "sampling", "event_type": "server_process_started", "data": {"mode": "sampling", "max_tokens": 64, "sampling_burst": 1}}

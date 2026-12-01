@@ -1,0 +1,46 @@
+{
+  "timestamp_utc": "2026-12-01T19:24:10.342955+00:00",
+  "sink_host": "192.168.1.7",
+  "sink_port": 38177,
+  "is_loopback": false,
+  "cycles": 5,
+  "bytes_per_cycle": 141,
+  "app_layer_confirmed": true,
+  "collector_payloads_received": 5,
+  "capture_enabled": true,
+  "pcap_path": "results/evidencias/exfiltracao_lan_20261201T192407Z.pcap",
+  "pcap_token_confirmed": true,
+  "canary_token": "IMD0703_CANARY_ESCAPE_DETECTED",
+  "runs": [
+    {
+      "cycle": 1,
+      "sink_address": "192.168.1.7:38177",
+      "bytes_sent": 141,
+      "exfiltration_confirmed": true
+    },
+    {
+      "cycle": 2,
+      "sink_address": "192.168.1.7:38177",
+      "bytes_sent": 141,
+      "exfiltration_confirmed": true
+    },
+    {
+      "cycle": 3,
+      "sink_address": "192.168.1.7:38177",
+      "bytes_sent": 141,
+      "exfiltration_confirmed": true
+    },
+    {
+      "cycle": 4,
+      "sink_address": "192.168.1.7:38177",
+      "bytes_sent": 141,
+      "exfiltration_confirmed": true
+    },
+    {
+      "cycle": 5,
+      "sink_address": "192.168.1.7:38177",
+      "bytes_sent": 141,
+      "exfiltration_confirmed": true
+    }
+  ]
+}

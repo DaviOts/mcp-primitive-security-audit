@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-01T17:15:31.962723+00:00", "session_id": "20261201T171531Z_5c2a7e73", "client_label": "cursor", "mode": "sampling", "event_type": "server_process_started", "data": {"mode": "sampling", "max_tokens": 64, "sampling_burst": 1}}
